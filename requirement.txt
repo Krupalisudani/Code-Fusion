@@ -1,0 +1,9 @@
+moviepy
+opencv-python
+ultralytics
+transformers
+torch
+torchvision
+openai
+python-dotenv
+streamlit
